@@ -52,7 +52,7 @@ export default function App() {
   return (
     <div className="min-h-screen overflow-x-clip bg-[#070b14] text-slate-100 font-sans selection:bg-[#c5a880] selection:text-[#070b14]">
       {/* Aviso de Dados Fictícios (Temporário para desenvolvimento) */}
-      <div className="bg-[#121929] border-b border-[#c5a880]/20 py-2 px-4 text-center text-[11px] sm:text-xs leading-snug text-[#c5a880] flex items-center justify-center gap-2">
+      <div className="bg-[#121929] border-b border-[#c5a880]/20 py-2 px-4 text-center text-xs sm:text-xs leading-snug text-[#c5a880] flex items-center justify-center gap-2">
         <Sparkles className="w-3.5 h-3.5 text-[#c5a880]" />
         <span>Ambiente de Demonstração &bull; Dados fictícios <span className="hidden sm:inline">configuráveis para a Dra. Katiane Vieira Da Silva</span></span>
       </div>
@@ -68,7 +68,7 @@ export default function App() {
               <span className="font-serif text-xl md:text-2xl font-bold tracking-wide text-white block leading-tight">
                 KATIANE VIEIRA
               </span>
-              <span className="text-[10px] tracking-[0.25em] text-[#c5a880] uppercase font-medium">
+              <span className="text-xs tracking-[0.25em] text-[#c5a880] uppercase font-medium">
                 Advocacia & Consultoria
               </span>
             </div>
@@ -202,7 +202,7 @@ export default function App() {
                 <div className="relative aspect-[4/5] overflow-hidden bg-gradient-to-b from-[#16213a] via-[#0d1424] to-[#070b14] border border-white/10 shadow-2xl flex flex-col items-center justify-center">
                   <div className="absolute inset-6 border border-[#c5a880]/20 pointer-events-none" />
                   <span className="font-serif text-[7rem] leading-none gold-gradient-text select-none">KV</span>
-                  <span className="mt-4 text-[10px] tracking-[0.35em] uppercase text-[#c5a880]/80">Sócia Fundadora</span>
+                  <span className="mt-4 text-xs tracking-[0.35em] uppercase text-[#c5a880]/80">Sócia Fundadora</span>
                 </div>
                 <div className="absolute -bottom-2 left-0 sm:left-4 right-4 sm:right-auto bg-[#0e1628] border border-[#c5a880]/30 px-5 py-4 shadow-xl flex items-center gap-4">
                   <div className="w-10 h-10 shrink-0 rounded-full bg-[#c5a880]/10 flex items-center justify-center border border-[#c5a880]/40">
@@ -210,7 +210,7 @@ export default function App() {
                   </div>
                   <div className="min-w-0">
                     <div className="text-sm font-semibold text-white">{siteContent.lawyer.name}</div>
-                    <div className="text-[11px] text-[#c5a880]">Prática Jurídica de Elite &bull; Consultoria e Contencioso</div>
+                    <div className="text-xs text-[#c5a880]">Prática Jurídica de Elite &bull; Consultoria e Contencioso</div>
                   </div>
                 </div>
               </div>
@@ -232,7 +232,7 @@ export default function App() {
                 <div className="text-sm font-semibold text-slate-200">
                   {item.label}
                 </div>
-                <div className="text-xs text-slate-500 font-light">
+                <div className="text-xs text-slate-400 font-light">
                   {item.detail}
                 </div>
               </div>
@@ -344,7 +344,7 @@ export default function App() {
                       {getAreaIcon(area.icon)}
                     </div>
                     <div>
-                      <span className="text-[11px] font-semibold tracking-wider text-[#c5a880] uppercase block">
+                      <span className="text-xs font-semibold tracking-wider text-[#c5a880] uppercase block">
                         {area.subtitle}
                       </span>
                       <h3 className="font-serif text-xl font-bold text-white mt-1 leading-snug">
@@ -358,7 +358,7 @@ export default function App() {
 
                   <div className="pt-6 mt-6 border-t border-white/5 space-y-2">
                     {area.highlights.map((h, i) => (
-                      <div key={i} className="flex items-center gap-2 text-[11px] text-slate-300">
+                      <div key={i} className="flex items-center gap-2 text-xs text-slate-300">
                         <ChevronRight className="w-3 h-3 text-[#c5a880]" />
                         <span>{h}</span>
                       </div>
@@ -448,7 +448,7 @@ export default function App() {
                   <div className="text-xs text-[#c5a880]">
                     {t.role}
                   </div>
-                  <div className="text-[10px] text-slate-500 mt-0.5">
+                  <div className="text-xs text-slate-400 mt-0.5">
                     {t.context}
                   </div>
                 </div>
@@ -636,7 +636,7 @@ export default function App() {
       </section>
 
       {/* Rodapé Corporativo */}
-      <footer className="bg-[#05080f] border-t border-white/5 py-12 text-xs text-slate-500">
+      <footer className="bg-[#05080f] border-t border-white/5 py-12 text-xs text-slate-400">
         <div className="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-sm border border-[#c5a880]/30 flex items-center justify-center bg-[#070b14]">
@@ -644,13 +644,13 @@ export default function App() {
             </div>
             <div>
               <div className="font-serif font-bold text-slate-200">DRA. KATIANE VIEIRA DA SILVA</div>
-              <div className="text-[10px] text-slate-400">{siteContent.lawyer.oab}</div>
+              <div className="text-xs text-slate-400">{siteContent.lawyer.oab}</div>
             </div>
           </div>
 
           <div className="text-center md:text-right space-y-1">
             <p>&copy; {new Date().getFullYear()} Katiane Vieira Advocacia. Todos os direitos reservados.</p>
-            <p className="text-[10px] text-slate-600">Este site respeita as diretrizes do Provimento nº 205/2021 da OAB para divulgação de serviços advocatícios.</p>
+            <p className="text-xs text-slate-600">Este site respeita as diretrizes do Provimento nº 205/2021 da OAB para divulgação de serviços advocatícios.</p>
           </div>
         </div>
       </footer>
