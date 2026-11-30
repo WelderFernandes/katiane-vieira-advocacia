@@ -195,42 +195,22 @@ export default function App() {
               </div>
             </div>
 
-            {/* Imagem / Card Visual de Prestígio */}
+            {/* Retrato institucional: monograma elegante (substituir pela foto real) */}
             <div className="lg:col-span-5 relative">
-              <div className="relative mx-auto max-w-md lg:max-w-none">
-                {/* Moldura Dourada */}
-                <div className="absolute -inset-1 rounded-sm border border-[#c5a880]/30 -rotate-1 opacity-70 pointer-events-none" />
-                <div className="relative rounded-sm overflow-hidden bg-[#0d1424] border border-white/10 shadow-2xl">
-                  <div className="aspect-[4/5] bg-gradient-to-t from-[#070b14] via-[#0d1424]/60 to-transparent relative flex flex-col justify-end p-8">
-                    {/* Imagem de Fundo Sofisticada (Unsplash Editorial Law/Architecture) */}
-                    <img 
-                      src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80" 
-                      alt="Dra. Katiane Vieira Da Silva" 
-                      className="absolute inset-0 w-full h-full object-cover object-top -z-10 brightness-[0.78] contrast-[1.08]"
-                    />
-
-                    <div className="space-y-3 relative z-10">
-                      <div className="text-[#c5a880] text-xs font-semibold uppercase tracking-widest">
-                        Sócia Fundadora
-                      </div>
-                      <h2 className="font-serif text-2xl font-bold text-white leading-tight">
-                        {siteContent.lawyer.name}
-                      </h2>
-                      <p className="text-xs text-slate-300 leading-relaxed font-light">
-                        Referência em negociações preventivas e no contencioso civil, empresarial e sucessório de grande envergadura.
-                      </p>
-                    </div>
-                  </div>
+              <div className="relative mx-auto max-w-md lg:max-w-none pb-8 pr-4">
+                <div className="absolute inset-0 translate-x-4 translate-y-4 border border-[#c5a880]/35 pointer-events-none" />
+                <div className="relative aspect-[4/5] overflow-hidden bg-gradient-to-b from-[#16213a] via-[#0d1424] to-[#070b14] border border-white/10 shadow-2xl flex flex-col items-center justify-center">
+                  <div className="absolute inset-6 border border-[#c5a880]/20 pointer-events-none" />
+                  <span className="font-serif text-[7rem] leading-none gold-gradient-text select-none">KV</span>
+                  <span className="mt-4 text-[10px] tracking-[0.35em] uppercase text-[#c5a880]/80">Sócia Fundadora</span>
                 </div>
-
-                {/* Card Flutuante de Indicador */}
-                <div className="absolute -bottom-6 -left-6 bg-[#0e1628]/95 backdrop-blur-md border border-[#c5a880]/30 p-4 rounded-sm shadow-xl hidden sm:flex items-center gap-4">
-                  <div className="w-10 h-10 rounded-full bg-[#c5a880]/10 flex items-center justify-center border border-[#c5a880]/40">
+                <div className="absolute -bottom-2 left-0 sm:left-4 right-4 sm:right-auto bg-[#0e1628] border border-[#c5a880]/30 px-5 py-4 shadow-xl flex items-center gap-4">
+                  <div className="w-10 h-10 shrink-0 rounded-full bg-[#c5a880]/10 flex items-center justify-center border border-[#c5a880]/40">
                     <Scale className="w-5 h-5 text-[#c5a880]" />
                   </div>
-                  <div>
-                    <div className="text-sm font-bold text-white">Prática Jurídica de Elite</div>
-                    <div className="text-[11px] text-[#c5a880]">Consultoria e Contencioso</div>
+                  <div className="min-w-0">
+                    <div className="text-sm font-semibold text-white">{siteContent.lawyer.name}</div>
+                    <div className="text-[11px] text-[#c5a880]">Prática Jurídica de Elite &bull; Consultoria e Contencioso</div>
                   </div>
                 </div>
               </div>
