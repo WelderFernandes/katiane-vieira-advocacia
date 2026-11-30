@@ -50,11 +50,11 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#070b14] text-slate-100 font-sans selection:bg-[#c5a880] selection:text-[#070b14]">
+    <div className="min-h-screen overflow-x-clip bg-[#070b14] text-slate-100 font-sans selection:bg-[#c5a880] selection:text-[#070b14]">
       {/* Aviso de Dados Fictícios (Temporário para desenvolvimento) */}
-      <div className="bg-[#121929] border-b border-[#c5a880]/20 py-2 px-4 text-center text-xs text-[#c5a880] flex items-center justify-center gap-2">
+      <div className="bg-[#121929] border-b border-[#c5a880]/20 py-2 px-4 text-center text-[11px] sm:text-xs leading-snug text-[#c5a880] flex items-center justify-center gap-2">
         <Sparkles className="w-3.5 h-3.5 text-[#c5a880]" />
-        <span>Ambiente de Demonstração &bull; Dados fictícios configuráveis para a Dra. Katiane Vieira Da Silva &bull; Modelo de Escritório Boutique</span>
+        <span>Ambiente de Demonstração &bull; Dados fictícios <span className="hidden sm:inline">configuráveis para a Dra. Katiane Vieira Da Silva</span></span>
       </div>
 
       {/* Navegação Superior */}
@@ -145,13 +145,13 @@ export default function App() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative pt-20 pb-32 overflow-hidden border-b border-white/5">
+      <section className="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden border-b border-white/5">
         {/* Fundo com efeito de luz ambiente */}
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-[#c5a880]/8 blur-[140px] pointer-events-none rounded-full" />
         <div className="absolute -top-32 right-0 w-[500px] h-[500px] bg-blue-900/10 blur-[160px] pointer-events-none rounded-full" />
 
         <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
-          <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
             
             <div className="lg:col-span-7 space-y-8">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#c5a880]/30 bg-[#0d1424]/80 text-[#c5a880] text-xs font-medium tracking-wide">
@@ -262,7 +262,7 @@ export default function App() {
       </section>
 
       {/* Sobre a Advogada e o Escritório */}
-      <section id="sobre" className="py-28 relative">
+      <section id="sobre" className="py-16 md:py-28 relative">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             
@@ -329,7 +329,7 @@ export default function App() {
       </section>
 
       {/* Áreas de Atuação Especializada */}
-      <section id="atuacao" className="py-24 bg-[#090f1d] border-y border-white/5 relative">
+      <section id="atuacao" className="py-16 md:py-24 bg-[#090f1d] border-y border-white/5 relative">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -404,7 +404,7 @@ export default function App() {
       </section>
 
       {/* Metodologia de Trabalho */}
-      <section id="metodo" className="py-24 relative">
+      <section id="metodo" className="py-16 md:py-24 relative">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           
           <div className="max-w-2xl mb-16 space-y-3">
@@ -439,7 +439,7 @@ export default function App() {
       </section>
 
       {/* Depoimentos e Reconhecimento */}
-      <section id="depoimentos" className="py-24 bg-[#090f1d] border-y border-white/5">
+      <section id="depoimentos" className="py-16 md:py-24 bg-[#090f1d] border-y border-white/5">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           
           <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
@@ -480,7 +480,7 @@ export default function App() {
       </section>
 
       {/* Seção de Contato e Agendamento */}
-      <section id="contato" className="py-28 relative">
+      <section id="contato" className="py-16 md:py-28 relative">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           
           <div className="grid lg:grid-cols-12 gap-12">
