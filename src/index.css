@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Efeito sutil de gradiente metálico dourado */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #dfc299 0%, #c5a880 50%, #9e7f52 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(135deg, rgba(197, 168, 128, 0.4), rgba(197, 168, 128, 0.05)) 1;
+}
+
+/* Suavidade do scroll */
+html {
+  scroll-behavior: smooth;
+}
